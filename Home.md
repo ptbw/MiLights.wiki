@@ -25,3 +25,5 @@ value is:
   When used with <b>dim</b> is a number between 0 and 100
  
   When used with <b>off</b> is not used
+
+![](https://github.com/ptbw/MiLights/blob/master/Screenshot%20from%202016-12-14%2011-39-24.png)

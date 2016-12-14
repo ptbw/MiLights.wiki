@@ -26,4 +26,6 @@ value is:
  
   When used with <b>off</b> is not used
 
+
+# Example from HaBridge:
 ![](https://github.com/ptbw/MiLights/blob/master/Screenshot%20from%202016-12-14%2011-39-24.png)
